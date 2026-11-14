@@ -5,14 +5,16 @@ import DisplayUser from './DisplayUser'
 import UpdateObjState from './UpdateObjState';
 import UpdateArrayState from './UpdateArrayState';
 import UseActionState from './UseActionState';
-
+import UserID from './UserID';
 function App() {
     const [user, setUser] = useState();
     return (
-        <div className="row">
+        <>
             <div className="m-5 col">
 
-                <UseActionState />
+                <UserID />
+
+                {/*<UseActionState />*/}
 
                 {/*<UpdateArrayState />*/}
 
@@ -22,7 +24,7 @@ function App() {
                 {/*<AddUser addUser={setUser} />*/}
                 {/*<DisplayUser userName={user} />*/}
             </div>
-        </div>
+        </>
     )
 }
 
