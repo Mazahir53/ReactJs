@@ -7,7 +7,7 @@ export default function NavBar() {
                 <Container>
                     <Nav className="me-auto">
                         <Nav.Link href="/DisplayUser">Home</Nav.Link>
-                        <Nav.Link href="/collage">Collage</Nav.Link>
+                        <Nav.Link href="/in/collage">Collage</Nav.Link>
                         <Nav.Link href="/UpdateArrayState">Array State</Nav.Link>
                         <Nav.Link href="/UseActionState">Action State</Nav.Link>
                         <Nav.Link href="/UpdateObjState">Obj State</Nav.Link>

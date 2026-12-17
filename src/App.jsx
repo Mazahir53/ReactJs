@@ -24,12 +24,14 @@ function App() {
                         <Route path="/UseActionState" element={<UseActionState />} />
                         <Route path="/UpdateObjState" element={<UpdateObjState />} />
                     </Route>
-                   
-                    <Route path="/collage" element={<Collage />} >
-                        <Route index element={<UpdateArrayState />} />
-                        <Route path="UpdateObjState" element={<UpdateObjState />} />
-                        <Route path="AddUser" element={<AddUser />} />
+                    <Route path="in">
+                        <Route path="/in/collage" element={<Collage />} >
+                            <Route index element={<UpdateArrayState />} />
+                            <Route path="UpdateObjState" element={<UpdateObjState />} />
+                            <Route path="AddUser" element={<AddUser />} />
+                        </Route>
                     </Route>
+                    
                     <Route path="/*" element={<h1>Page Not Found....</h1>} />
                     {/*<Route path="/*" element={<Navigate to="/collage" />} />*/}
                 </Routes>
