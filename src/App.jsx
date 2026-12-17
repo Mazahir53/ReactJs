@@ -6,13 +6,35 @@ import UpdateObjState from './UpdateObjState';
 import UpdateArrayState from './UpdateArrayState';
 import UseActionState from './UseActionState';
 import UserID from './UserID';
+import Collage from './Collage';
+import { SubjectContext } from './ContextData';
+import NavBar from './NavBar';
+import { Routes, Route, Navigate } from 'react-router';
 function App() {
     const [user, setUser] = useState();
     return (
         <>
             <div className="m-5 col">
+                <NavBar />
 
-                <UserID />
+                <Routes>
+                    <Route path="/DisplayUser" element={<DisplayUser />} />
+                    <Route path="/UpdateArrayState" element={<UpdateArrayState />} />
+                    <Route path="/collage" element={<Collage />} >
+                        <Route path="UpdateArrayState" element={<UpdateArrayState />} />
+                        <Route path="UpdateObjState" element={<UpdateObjState />} />
+                        <Route path="AddUser" element={<AddUser />} />
+                    </Route>
+                    <Route path="/UseActionState" element={<UseActionState />} />
+                    <Route path="/UpdateObjState" element={<UpdateObjState />} />
+                    <Route path="/*" element={<h1>Page Not Found....</h1>} />
+                    {/*<Route path="/*" element={<Navigate to="/collage" />} />*/}
+                </Routes>
+
+                {/*<SubjectContext.Provider value="">*/}
+                {/*    <Collage/>*/}
+                {/*</SubjectContext.Provider>*/}
+                {/*<UserID />*/}
 
                 {/*<UseActionState />*/}
 
