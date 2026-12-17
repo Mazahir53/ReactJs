@@ -15,18 +15,21 @@ function App() {
     return (
         <>
             <div className="m-5 col">
-                <NavBar />
+                
 
                 <Routes>
-                    <Route path="/DisplayUser" element={<DisplayUser />} />
-                    <Route path="/UpdateArrayState" element={<UpdateArrayState />} />
+                    <Route element={<NavBar />}>
+                        <Route path="/DisplayUser" element={<DisplayUser />} />
+                        <Route path="/UpdateArrayState" element={<UpdateArrayState />} />
+                        <Route path="/UseActionState" element={<UseActionState />} />
+                        <Route path="/UpdateObjState" element={<UpdateObjState />} />
+                    </Route>
+                   
                     <Route path="/collage" element={<Collage />} >
-                        <Route path="UpdateArrayState" element={<UpdateArrayState />} />
+                        <Route index element={<UpdateArrayState />} />
                         <Route path="UpdateObjState" element={<UpdateObjState />} />
                         <Route path="AddUser" element={<AddUser />} />
                     </Route>
-                    <Route path="/UseActionState" element={<UseActionState />} />
-                    <Route path="/UpdateObjState" element={<UpdateObjState />} />
                     <Route path="/*" element={<h1>Page Not Found....</h1>} />
                     {/*<Route path="/*" element={<Navigate to="/collage" />} />*/}
                 </Routes>
