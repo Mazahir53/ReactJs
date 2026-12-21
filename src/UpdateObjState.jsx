@@ -1,5 +1,6 @@
 import { useState } from "react"
 import { Form } from 'react-bootstrap'
+import { Link } from "react-router"
 export default function UpdateObjState() {
     const [data, addData] = useState(
         {
@@ -47,7 +48,7 @@ export default function UpdateObjState() {
                 onChange={(event) => updateSurnameName(event.target.value)}
             />
 
-            <h2 className="mt-5 text-start">Name : {data.name}</h2>
+            <h2 className="mt-5 text-start">Name : <Link to={"/UserID/" + data.name}>{data.name}</Link></h2>
             <h2 className="my-4 text-start">Middle Name : {data.info.midName}</h2>
             <h2 className="text-start">Suranam : {data.info.surname}</h2>
         </div>
