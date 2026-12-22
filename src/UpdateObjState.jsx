@@ -48,9 +48,9 @@ export default function UpdateObjState() {
                 onChange={(event) => updateSurnameName(event.target.value)}
             />
 
-            <h2 className="mt-5 text-start">Name : <Link to={"/UserID/" + data.name}>{data.name}</Link></h2>
-            <h2 className="my-4 text-start">Middle Name : {data.info.midName}</h2>
-            <h2 className="text-start">Suranam : {data.info.surname}</h2>
+            <h2 className="mt-5 text-start">Name : <Link to={"/UserID/" + data.name + "/" + data.info.midName + "/" + data.info.surname}>{data.name}</Link></h2>
+            <h2 className="my-4 text-start">Middle Name : <Link to={"/UserID/" + data.name + "/" + data.info.midName + "/" + data.info.surname}> {data.info.midName}</Link></h2>
+            <h2 className="text-start">Suranam : <Link to={"/UserID/" + data.name + "/" + data.info.midName + "/" + data.info.surname}>{data.info.surname}</Link></h2>
         </div>
     )
 }

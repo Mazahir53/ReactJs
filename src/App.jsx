@@ -23,7 +23,7 @@ function App() {
                         <Route path="/UpdateArrayState" element={<UpdateArrayState />} />
                         <Route path="/UseActionState" element={<UseActionState />} />
                         <Route path="/UpdateObjState" element={<UpdateObjState />} />
-                        <Route path="/UserID/:name" element={<UserID />} />
+                        <Route path="/UserID/:name/:mname?/:surname?" element={<UserID />} />
                     </Route>
                     <Route path="in">
                         <Route path="/in/collage" element={<Collage />} >
