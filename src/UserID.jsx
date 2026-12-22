@@ -18,7 +18,7 @@ export default function UserID() {
                 <label htmlFor={lname}>Last name:</label><br />
                 <input type="text" id={lname} name="lname" className="bg-white p-1 border-2 rounded text-black" value={paramData.surname} />
                 <br /><br />
-                <button type="submit" id={btn}>Submit</button>
+                <button type="submit" id={btn} className="rounded bg-sky-500 px-4 py-2 text-sm font-semibold text-white">Submit</button>
             </form>
 
             <h1 className="py-4">User Details: {paramData.name} {paramData.mname} {paramData.surname}</h1>
