@@ -16,9 +16,9 @@ export default function UserAPI() {
 
 	return (
 		<div>
-			<h1 className="!text-gray-600">User Data:</h1>
+			<h1 className="text-gray-600">User Data:</h1>
 			{userData && userData.map((user) => (
-				<ul className="!pl-[10px]">
+				<ul className="pl-[10px]">
 					<li>{user.id}. {user.name} - {user.email}</li>
 				</ul>
 			))}
