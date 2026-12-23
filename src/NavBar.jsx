@@ -11,6 +11,7 @@ export default function NavBar() {
                         <NavLink href="/UpdateArrayState">Array State</NavLink>
                         <NavLink href="/UseActionState">Action State</NavLink>
                         <NavLink href="/UpdateObjState">Obj State</NavLink>
+                        <NavLink href="/UserAPI">User API Data</NavLink>
                     </Nav>
                 </Container>
             </Navbar>

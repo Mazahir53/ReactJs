@@ -6,6 +6,7 @@ import UpdateObjState from './UpdateObjState';
 import UpdateArrayState from './UpdateArrayState';
 import UseActionState from './UseActionState';
 import UserID from './UserID';
+import UserAPI from './UserAPI';
 import Collage from './Collage';
 import { SubjectContext } from './ContextData';
 import NavBar from './NavBar';
@@ -23,6 +24,7 @@ function App() {
                         <Route path="/UpdateArrayState" element={<UpdateArrayState />} />
                         <Route path="/UseActionState" element={<UseActionState />} />
                         <Route path="/UpdateObjState" element={<UpdateObjState />} />
+                        <Route path="/UserAPI" element={<UserAPI />} />
                         <Route path="/UserID/:name/:mname?/:surname?" element={<UserID />} />
                     </Route>
                     <Route path="in">
